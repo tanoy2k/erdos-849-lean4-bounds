@@ -1,0 +1,15 @@
+name = "erdos849partial"
+version = "1.0.0"
+defaultTargets = ["Erdos849"]
+
+[leanOptions]
+pp.unicode.fun = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "Erdos849"
+moreLeanArgs = ["-M", "3072"]
